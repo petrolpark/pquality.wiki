@@ -97,6 +97,8 @@ Note that the entry uses the ID of the Contaminant, not the ID of the correspond
 
 # Optional Bits
 
+You now have everything you need for the new Quality to be functional, but there are a few more things you may wish to add to bring your new Quality in line with the default ones added by **pquality**.
+
 ## Adding the Contaminants to the `hidden` Tag
 
 Contaminants can have tags in the same way as any registered object in Minecraft. The `petrolpark:hidden` Contaminant tag will mean the Contaminant is not shown in the tooltips of Items. **pquality** adds all the Contaminants corresponding to its default Qualities to this tag because the Quality of an Item is shown by the icon, not a tooltip line. Remember that the path of the Contaminant registry is `petrolpark/contaminant` not just `contaminant`, so Contaminant tags go in `data/namespace/tags/petrolpark/contaminant`.
