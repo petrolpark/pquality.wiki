@@ -44,7 +44,7 @@ public class MyMod {
         return () -> () -> {
             PqualityUtil.qualityMultiplier = stack -> QualityUtil.getQuality(stack)::multiply;
             PqualityUtil.qualityBigultiplier = stack -> QualityUtil.getQuality(stack)::bigMultiply;
-            PqualityUtil.qualityReducer= stack -> QualityUtil.getQuality(stack)::reduce;
+            PqualityUtil.qualityReducer = stack -> QualityUtil.getQuality(stack)::reduce;
         };
     };
 }
