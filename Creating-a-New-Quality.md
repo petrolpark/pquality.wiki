@@ -117,7 +117,7 @@ Forge provides a system of [Global Loot Modifiers](https://docs.minecraftforge.n
 }
 ```
 
-`contaminant` must take a Contaminant ID. `chance` can take any [Number Provider](https://minecraft.wiki/w/Loot_table#Number_provider). The Petrolpark library provides [a few new Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers), of which **pquality** makes use.
+`contaminant` must take a Contaminant ID. `chance` is the chance *per Item Stack* that the Contaminant will be applied, and can take any [Number Provider](https://minecraft.wiki/w/Loot_table#Number_provider). The Petrolpark library provides [a few new Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers), of which **pquality** makes use.
 
 # Resources Structure
 
