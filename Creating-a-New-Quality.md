@@ -74,23 +74,6 @@ Colors are given as hexadecimal numbers but in denary (JSON does not support hex
 }
 ```
 
-## Datapack Structure
-
-Here's how the resources folder might look currently:
-
-```
-data
-└── examplemod
-    ├── petrolpark
-    |   └── contaminant
-    |       ├── emerald_quality.json
-    |       └── iron_quality.json
-    └── pquality
-        └── quality
-            ├── emerald.json
-            └── iron.json
-```
-
 # Assets
 
 ## Icon
@@ -104,15 +87,49 @@ Every Contaminant requires two entries in the language file, and Quality Contami
 ```json
 "values": {
     "contaminant.examplemod.emerald_quality": "Emerald Quality",
-    "contaminant.examplemod.emerald_quality.absent: "Not Emerald Quality",
+    "contaminant.examplemod.emerald_quality.absent": "Not Emerald Quality",
     "contaminant.examplemod.iron_quality": "Iron Quality",
-    "contaminant.examplemod.iron_quality.absent: "Not Iron Quality"
+    "contaminant.examplemod.iron_quality.absent": "Not Iron Quality"
 }
 ```
 
 Note that the entry uses the ID of the Contaminant, not the ID of the corresponding Quality.
 
+# Optional Bits
+
 ## Adding the Contaminants to the `hidden` Tag
 
+# Resources Structure
 
-
+Here's how the resources folder might look with everything important added:
+```
+├── assets
+|   └── examplemod
+|       └── textures
+|           └── quality
+|               ├── emerald.png
+|               └── iron.png
+└── data
+    ├── examplemod
+    |   ├── petrolpark
+    |   |   └── contaminant
+    |   |       ├── emerald_quality.json
+    |   |       └── iron_quality.json
+    |   ├── loot_modifiers
+    |   |   ├── emerald_quality_block_drops.json
+    |   |   ├── emerald_quality_mob_drops.json
+    |   |   ├── iron_quality_block_drops.json
+    |   |   └── iron_quality_mob_drops.json
+    |   └── pquality
+    |       └── quality
+    |           ├── emerald.json
+    |           └── iron.json
+    ├── forge
+    |   └── loot_modifiers
+    |       └── global_loot_modifiers.json
+    └── petrolpark
+        └── tags
+            └── petrolpark
+                └── contaminant
+                    └── hidden.json
+```
