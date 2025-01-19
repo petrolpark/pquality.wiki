@@ -21,7 +21,7 @@ Let's go through these step by step with the example of adding two new Qualities
 
 The first thing we shall add is the Quality itself. The Contaminant controls how the Quality is passed between Items but the Quality object itself controls the behaviour - how much it multiplies stats by.
 
-Qualities are registered in a Datapack Registry (the same sort of Registry used by Biomes). You will need to add a `.json` file for each new Quality in the directory `data/examplemod/pqualtity/quality` (The only thing you should change about that path is `examplemod` to the namespace of your mod. If you change the path in any other way, your Qualities will not be found). Quality `.json` files have this format:
+Qualities are registered in a Datapack Registry (the same sort of Registry used by Biomes). You will need to add a `.json` file for each new Quality in the directory `data/examplemod/pqualtity/quality` (The only thing you should change about that path is `examplemod` to the namespace of your mod. If you change the path in any other way, your Qualities will not be found). Quality `.json` files have this format (using `emerald.json` as the example):
 
 ```json
 {
@@ -98,6 +98,26 @@ Note that the entry uses the ID of the Contaminant, not the ID of the correspond
 # Optional Bits
 
 ## Adding the Contaminants to the `hidden` Tag
+
+Contaminants can have tags in the same way as any registered object in Minecraft. The `petrolpark:hidden` Contaminant tag will mean the Contaminant is not shown in the tooltips of Items. **pquality** adds all the Contaminants corresponding to its default Qualities to this tag because the Quality of an Item is shown by the icon, not a tooltip line. Remember that the path of the Contaminant registry is `petrolpark/contaminant` not just `contaminant`, so Contaminant tags go in `data/namespace/tags/petrolpark/contaminant`.
+
+## Global Loot Modifiers
+
+Forge provides a system of [Global Loot Modifiers](https://docs.minecraftforge.net/en/latest/resources/server/glm/), which **pquality** uses to apply Qualities to all drops. Follow that guide for adding Global Loot Modifiers, but know that the Petrolpark library provides the Global Loot Modifier Type `petrolpark:contaminate`, which takes this format:
+
+```json
+{
+    "type": "petrolpark:contaminate",
+    "conditions": [],
+    "contaminant": "examplemod:emerald_quality",
+    "chance": {
+        "type": "minecraft:constant",
+        "value": 0.5
+    }
+}
+```
+
+`contaminant` must take a Contaminant ID. `chance` can take any [Number Provider](https://minecraft.wiki/w/Loot_table#Number_provider). The Petrolpark library provides [a few new Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers), of which **pquality** makes use.
 
 # Resources Structure
 
