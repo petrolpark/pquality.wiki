@@ -15,6 +15,8 @@ There are then some optional things we can add too:
 
 Let's go through these step by step with the example of adding two new Qualities, `examplemod:emerald` and `examplemod:iron`. Obviously you will need to substitute `examplemod` for your own mod or datapack namespace.
 
+# Registration
+
 ## Registering the Quality
 
 The first thing we shall add is the Quality itself. The Contaminant controls how the Quality is passed between Items but the Quality object itself controls the behaviour - how much it multiplies stats by.
@@ -47,13 +49,15 @@ If you're unsure of what a Contaminant is, read about them [here](https://github
 }
 ```
 
+Again, all fields are mandatory.
+
 ### Preservation Proportion
 
 The `preservationProportion` determines the proportion of Items with the Contaminant (or the Quality Contaminant here) are needed for the product of those Items to also have that Contaminant (Quality Contaminant). If this is `0.5`, for example, then an Item crafted from six other Items will need three of those Items to be Emerald Quality for it to be Emerald Quality. The `preservationProportion` is also used for other ways contaminable objects can be combined, such as mixing contaminated Fluids.
 
 ### Colors
 
-`color` is the color of the text used if the Contaminant is shown in the tooltip. By default, Contaminants are listed in the tooltip of an Item, but if you have only played with **pquality** you will not have seen this as the Contaminants corresponding to all Qualities have been [hidden](#adding-the-contaminants-to-the-hidden-tag). Likewise, `absentColor` is the color of the text used if the Item does *not* have that Contaminant (as some Items can have certain Contaminants by default, this is sometimes useful information to have - just not with Qualities). You do not need to worry too much about this but you may like to choose colors that match the Icon you will be using anyway, in case other mods do hook into the Contaminant system and show the colored name.
+`color` is the color of the text used if the Contaminant is shown in the tooltip. By default, Contaminants are listed in the tooltip of an Item, but if you have only played with **pquality** you will not have seen this as the Contaminants corresponding to all Qualities have been [hidden](#adding-the-contaminants-to-the-hidden-tag). Likewise, `absentColor` is the color of the text used if the Item does *not* have that Contaminant (as some Items can have certain Contaminants by default, this is sometimes useful information to have - just not with Qualities). If you are hiding the Quality Contaminant (as recommended) you do not need to worry too much about this but you may still like to choose colors that match the Icon you will be using anyway, in case other mods do hook into the Contaminant system and show the colored name.
 
 Colors are given as hexadecimal numbers but in denary (JSON does not support hex). Once you have picked a color, you can convert the hex code to denary with a simple Google search, e.g. "convert hex to dec 85B09A". The resultant number is what goes in the `color` and `absentColor`.
 
@@ -69,6 +73,29 @@ Colors are given as hexadecimal numbers but in denary (JSON does not support hex
     "children": []
 }
 ```
+
+### Datapack Structure
+
+Here's how the resources folder might look currently:
+
+```
+data
+└── examplemod
+    ├── petrolpark
+    |   └── contaminant
+    |       ├── emerald_quality.json
+    |       └── iron_quality.json
+    └── pquality
+        └── quality
+            ├── emerald.json
+            └── iron.json
+```
+
+# Assets
+
+## Icon
+
+## Contaminant Language Entries
 
 ## Adding the Contaminants to the `hidden` Tag
 
