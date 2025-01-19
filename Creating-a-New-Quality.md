@@ -74,7 +74,7 @@ Colors are given as hexadecimal numbers but in denary (JSON does not support hex
 }
 ```
 
-### Datapack Structure
+## Datapack Structure
 
 Here's how the resources folder might look currently:
 
@@ -95,7 +95,20 @@ data
 
 ## Icon
 
+The reason Quality Contaminants are not listed in the Item tooltip is because their icon is usually shown instead, and nobody likes reading. Textures for Quality icons are 16x16 `.png` files, like most Items. They should go in `assets/examplemod/textures/quality`.
+
 ## Contaminant Language Entries
+
+Every Contaminant requires two entries in the language file, and Quality Contaminants are no different, even if these names are not seen with base **pquality**. The lang file should have something like this:
+
+```json
+    //...
+    "contaminant.examplemod.emerald_quality": "Emerald Quality",
+    "contaminant.examplemod.emerald_quality.absent: "Not Emerald Quality"
+    "contaminant.examplemod.iron_quality": "Iron Quality",
+    "contaminant.examplemod.iron_quality.absent: "Not Iron Quality"
+    //...
+```
 
 ## Adding the Contaminants to the `hidden` Tag
 
