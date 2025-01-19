@@ -29,7 +29,7 @@ Then, somewhere in mod initiation, add some code that replaces the behaviour of 
 
 ```java
 
-import com.petrolpark.pquality.core.QualityUtil
+import com.petrolpark.pquality.core.QualityUtil;
 
 @Mod(MyMod.MODID)
 public class MyMod {
