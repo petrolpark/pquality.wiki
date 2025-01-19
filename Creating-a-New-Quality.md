@@ -102,13 +102,15 @@ The reason Quality Contaminants are not listed in the Item tooltip is because th
 Every Contaminant requires two entries in the language file, and Quality Contaminants are no different, even if these names are not seen with base **pquality**. The lang file should have something like this:
 
 ```json
-    //...
+"values": {
     "contaminant.examplemod.emerald_quality": "Emerald Quality",
-    "contaminant.examplemod.emerald_quality.absent: "Not Emerald Quality"
+    "contaminant.examplemod.emerald_quality.absent: "Not Emerald Quality",
     "contaminant.examplemod.iron_quality": "Iron Quality",
     "contaminant.examplemod.iron_quality.absent: "Not Iron Quality"
-    //...
+}
 ```
+
+Note that the entry uses the ID of the Contaminant, not the ID of the corresponding Quality.
 
 ## Adding the Contaminants to the `hidden` Tag
 
