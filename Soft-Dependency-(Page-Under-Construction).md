@@ -23,7 +23,7 @@ public class PqualityUtil {
 }
 ```
 
-As this class does not have any dependency on any **pquality** classes, it can be used throughout your mod even if **pquality** is not installed.
+As this class does not have any dependency on any **pquality** classes, it can be used throughout your mod even if **pquality** is not installed. If the static methods are called without **pquality** installed it will just return the base number, same as if the Item Stack had no Quality.
 
 Then, somewhere in mod initiation, add some code that replaces the behaviour of the Quality functions if **pquality** is installed:
 
