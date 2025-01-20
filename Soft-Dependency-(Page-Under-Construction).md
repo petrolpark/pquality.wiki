@@ -43,7 +43,7 @@ public class MyMod {
     private Supplier<Runnable> pqualityCompat() {
         return () -> () -> {
             PqualityUtil.qualityMultiplier = (stack, d) -> QualityUtil.getQuality(stack).multiply(d);
-            PqualityUtil.qualityBigultiplier = (stack, d) -> QualityUtil.getQuality(stack).bigMultiply(d);
+            PqualityUtil.qualityBigMultiplier = (stack, d) -> QualityUtil.getQuality(stack).bigMultiply(d);
             PqualityUtil.qualityReducer = (stack, d) -> QualityUtil.getQuality(stack).reduce(d);
         };
     };
