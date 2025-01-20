@@ -7,7 +7,7 @@ Make a class called something like `PqualityUtil` of a format like this:
 ```java
 public class PqualityUtil {
 
-    protected static BiFunction<ItemStack, Double, Double> qualityMultiplier = stack -> 1d, qualityBigMultiplier = stack -> 1d, qualityReducer = stack -> 1d;
+    protected static BiFunction<ItemStack, Double, Double> qualityMultiplier = (stack, d) -> d, qualityBigMultiplier = (stack, d) -> d, qualityReducer = (stack, d) -> d;
     
     public static final double multiply(ItemStack stack, double value) {
         return qualityMultiplier.apply(stack, value);
