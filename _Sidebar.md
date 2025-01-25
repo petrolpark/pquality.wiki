@@ -1,6 +1,7 @@
 ### [Home](https://github.com/petrolpark/Destroy/wiki/Home)
 ### For Developers
 &nbsp;&nbsp;&nbsp;[Creating a New Quality](https://github.com/petrolpark/pquality/wiki/Creating-a-New-Quality)<br>
+&nbsp;&nbsp;&nbsp;[Create Addon Compatibility](https://github.com/petrolpark/pquality/wiki/Create-Addon-Compatibility)<br>
 
 ### Changelogs
 
