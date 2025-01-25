@@ -18,7 +18,6 @@ This is only recommended if you don't have a hard dependency on **pquality**. If
 Here's how your datapack should look if you follow this suggested method:
 
 ```
-├── assets
 └── data
     ├── petrolpark
     |   └── tags
