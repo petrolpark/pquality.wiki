@@ -5,7 +5,7 @@
 
 ### Tag the Item
 
-By default, any Items which are Blocks (can be placed down) can not have [Contaminants](https://github.com/petrolpark/Create-Library/wiki/Contamination) (because they would lose their Contamination once placed), and therefore cannot have a Quality. To fix this, add the Item corresponding to your Create machine to the **Item tag** (not Block tag) `petrolpark:contaminable_blocks`.
+By default, any Items which are Blocks (can be placed down) cannot have [Contaminants](https://github.com/petrolpark/Create-Library/wiki/Contamination) (because they would lose their Contamination once placed), and therefore cannot have a Quality. To fix this, add the Item corresponding to your Create machine to the **Item tag** (not Block tag) `petrolpark:contaminable_blocks`.
 
 ### Make sure the Block Entity is Contaminable
 
