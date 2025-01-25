@@ -12,3 +12,19 @@ By default, any Items which are Blocks (can be placed down) cannot have [Contami
 If your Block Entity is a `KineticBlockEntity` all you will need to do is add the Block Entity Type to the **Block Entity Type tag** (not Block tag) `pquality:quality_affects_stress_impact`. This automatically adds a `ContaminationBehaviour` to your Block Entity and will cause the Stress Impact to depend on Quality (unless the method `calculateStressApplied` is overridden).
 
 This is only recommended if you don't have a hard dependency on **pquality**. If you do, you should add the `ContaminationBehaviour` in the `addBehaviours` method of SmartBlockEntity, and transfer the Contamination of the Item to the Contamination of the Block Entity as suggested in the JavaDocs for `ContaminationBehaviour`.
+
+### Datapack Structure
+
+Here's how your datapack should look if you follow this suggested method:
+
+```
+├── assets
+└── data
+    ├── pquality
+    |   └── block_entity_type
+    |       └── quality_affects_stress_impact.json
+    └── petrolpark
+        └── tags
+            └── items
+                └── contaminable_blocks.json
+```
