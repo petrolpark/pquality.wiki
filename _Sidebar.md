@@ -6,3 +6,4 @@
 ### Changelogs
 
 &nbsp;&nbsp;&nbsp;[0.0.1](https://github.com/petrolpark/pquality/wiki/0.0.1)<br>
+&nbsp;&nbsp;&nbsp;[0.0.2](https://github.com/petrolpark/pquality/wiki/0.0.2)<br>
