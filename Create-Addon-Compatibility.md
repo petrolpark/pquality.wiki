@@ -21,8 +21,9 @@ Here's how your datapack should look if you follow this suggested method:
 ├── assets
 └── data
     ├── pquality
-    |   └── block_entity_type
-    |       └── quality_affects_stress_impact.json
+    |   └── tags
+    |       └── block_entity_type
+    |           └── quality_affects_stress_impact.json
     └── petrolpark
         └── tags
             └── items
