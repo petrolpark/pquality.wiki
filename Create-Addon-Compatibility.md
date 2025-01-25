@@ -20,12 +20,12 @@ Here's how your datapack should look if you follow this suggested method:
 ```
 ├── assets
 └── data
-    ├── pquality
+    ├── petrolpark
     |   └── tags
-    |       └── block_entity_type
-    |           └── quality_affects_stress_impact.json
-    └── petrolpark
+    |       └── items
+    |           └── contaminable_blocks.json
+    └── pquality
         └── tags
-            └── items
-                └── contaminable_blocks.json
+            └── block_entity_type
+                └── quality_affects_stress_impact.json
 ```
