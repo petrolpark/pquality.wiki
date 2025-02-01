@@ -7,3 +7,4 @@
 
 &nbsp;&nbsp;&nbsp;[0.0.1](https://github.com/petrolpark/pquality/wiki/0.0.1)<br>
 &nbsp;&nbsp;&nbsp;[0.0.2](https://github.com/petrolpark/pquality/wiki/0.0.2)<br>
+&nbsp;&nbsp;&nbsp;[0.1.0](https://github.com/petrolpark/pquality/wiki/0.1.0)<br>
